@@ -1,0 +1,2 @@
+# Evidence provenance
+`test_output.txt` is actual output of the automated HTTP test suite. `interface_capture_output.txt` records a second isolated server session. The four PNGs are Chromium screenshots of actual server responses rendered via set_content; direct browser navigation was blocked by the execution environment. They are not live interactive browser screenshots. Capture live screenshots during your own demonstration. No real credentials or runtime keys are included.

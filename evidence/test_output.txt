@@ -1,0 +1,259 @@
+test_all (__main__.SecurityTests.test_all) ... 127.0.0.1 - - [25/Nov/2026 15:32:56] "POST /login HTTP/1.1" 303 -
+127.0.0.1 - - [25/Nov/2026 15:32:56] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:32:56] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:32:57] "POST /login HTTP/1.1" 303 -
+127.0.0.1 - - [25/Nov/2026 15:32:57] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:32:57] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:32:57] "POST /login HTTP/1.1" 303 -
+127.0.0.1 - - [25/Nov/2026 15:32:57] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:32:57] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:32:57] "POST /login HTTP/1.1" 303 -
+127.0.0.1 - - [25/Nov/2026 15:32:57] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:32:57] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:32:57] "POST /upload HTTP/1.1" 303 -
+127.0.0.1 - - [25/Nov/2026 15:32:57] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:32:57] "POST /upload HTTP/1.1" 303 -
+127.0.0.1 - - [25/Nov/2026 15:32:57] "GET / HTTP/1.1" 200 -
+Multipart binary upload: expected=200; actual=200; PASS
+127.0.0.1 - - [25/Nov/2026 15:32:57] "GET /download/d31ff8cab93842528bde89d409cb2b9b HTTP/1.1" 200 -
+Binary round trip: expected=(200, b'\x00\xff\x80PDF-like\r\n\x00'); actual=(200, b'\x00\xff\x80PDF-like\r\n\x00'); PASS
+127.0.0.1 - - [25/Nov/2026 15:32:57] "POST /delete/d31ff8cab93842528bde89d409cb2b9b HTTP/1.1" 303 -
+127.0.0.1 - - [25/Nov/2026 15:32:57] "GET / HTTP/1.1" 200 -
+Binary deletion: expected=200; actual=200; PASS
+127.0.0.1 - - [25/Nov/2026 15:32:57] "GET /download/03827cc4c33b43ae8c93575018f0e3d6 HTTP/1.1" 200 -
+Positive owner retrieval: expected=(200, b'Synthetic confidential document 123'); actual=(200, b'Synthetic confidential document 123'); PASS
+127.0.0.1 - - [25/Nov/2026 15:32:57] "GET /download/03827cc4c33b43ae8c93575018f0e3d6 HTTP/1.1" 403 -
+1 Unauthorized access: expected=403; actual=403; PASS
+127.0.0.1 - - [25/Nov/2026 15:32:57] "POST /upload HTTP/1.1" 303 -
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf309b70>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf309d50>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf309e40>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf309f30>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30a110>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30a200>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30a2f0>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30a3e0>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30a4d0>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30a5c0>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30a6b0>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30a7a0>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30a020>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30a980>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30aa70>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30ab60>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30ac50>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30ad40>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30ae30>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30af20>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30a890>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30b100>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30b1f0>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30b2e0>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30b5b0>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30b6a0>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30b790>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30b880>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30b4c0>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30b970>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30ba60>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30bb50>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30bf10>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf394040>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30be20>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf394130>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30b010>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30b3d0>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30bd30>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf394220>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf394310>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf30bc40>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf3944f0>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf3945e0>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf3946d0>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf3947c0>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf3948b0>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf394a90>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf394b80>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf394c70>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf394d60>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf394e50>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf394f40>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf395030>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf395120>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf395210>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf395300>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf3953f0>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf3954e0>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf3955d0>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf3956c0>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf3957b0>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf3949a0>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf395990>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7febcf395a80>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+127.0.0.1 - - [25/Nov/2026 15:32:57] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:32:57] "GET /download/ec41bfeb998e469cb7069cb1d2c5a30d HTTP/1.1" 403 -
+2 Identifier manipulation: expected=403; actual=403; PASS
+3 Storage exposure: plaintext absent: expected=False; actual=False; PASS
+127.0.0.1 - - [25/Nov/2026 15:32:57] "GET /download/03827cc4c33b43ae8c93575018f0e3d6 HTTP/1.1" 409 -
+4 Modified blob: expected=409; actual=409; PASS
+127.0.0.1 - - [25/Nov/2026 15:32:57] "POST /share/03827cc4c33b43ae8c93575018f0e3d6 HTTP/1.1" 303 -
+127.0.0.1 - - [25/Nov/2026 15:32:57] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:32:57] "GET /download/03827cc4c33b43ae8c93575018f0e3d6 HTTP/1.1" 200 -
+Viewer download: expected=200; actual=200; PASS
+127.0.0.1 - - [25/Nov/2026 15:32:57] "POST /delete/03827cc4c33b43ae8c93575018f0e3d6 HTTP/1.1" 403 -
+5 Privilege misuse: expected=403; actual=403; PASS
+127.0.0.1 - - [25/Nov/2026 15:32:57] "GET /download/03827cc4c33b43ae8c93575018f0e3d6 HTTP/1.1" 403 -
+Admin cannot read: expected=403; actual=403; PASS
+127.0.0.1 - - [25/Nov/2026 15:32:57] "POST /share/03827cc4c33b43ae8c93575018f0e3d6 HTTP/1.1" 303 -
+127.0.0.1 - - [25/Nov/2026 15:32:57] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:32:57] "POST /replace/03827cc4c33b43ae8c93575018f0e3d6 HTTP/1.1" 303 -
+127.0.0.1 - - [25/Nov/2026 15:32:57] "GET / HTTP/1.1" 200 -
+Editor replacement: expected=200; actual=200; PASS
+127.0.0.1 - - [25/Nov/2026 15:32:57] "GET /download/03827cc4c33b43ae8c93575018f0e3d6 HTTP/1.1" 200 -
+Owner sees edit: expected=(200, b'edited content'); actual=(200, b'edited content'); PASS
+127.0.0.1 - - [25/Nov/2026 15:32:57] "POST /revoke/03827cc4c33b43ae8c93575018f0e3d6 HTTP/1.1" 303 -
+127.0.0.1 - - [25/Nov/2026 15:32:57] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:32:57] "GET /download/03827cc4c33b43ae8c93575018f0e3d6 HTTP/1.1" 403 -
+6 Revocation: expected=403; actual=403; PASS
+Audit intact: expected=True; actual=True; PASS
+7 Audit alteration: expected=False; actual=False; PASS
+127.0.0.1 - - [25/Nov/2026 15:32:57] "POST /delete/03827cc4c33b43ae8c93575018f0e3d6 HTTP/1.1" 303 -
+127.0.0.1 - - [25/Nov/2026 15:32:57] "GET / HTTP/1.1" 200 -
+Owner deletion: expected=200; actual=200; PASS
+Deleted blob absent: expected=False; actual=False; PASS
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.566s
+
+OK
